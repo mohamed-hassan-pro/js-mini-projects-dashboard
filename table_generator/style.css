@@ -1,0 +1,57 @@
+@import url('../global-theme.css');
+
+.table-wrapper {
+    overflow-x: auto;
+    width: 100%;
+    border-radius: var(--radius);
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+th {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 16px 20px;
+    font-weight: 600;
+    color: var(--primary);
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+}
+
+td {
+    padding: 16px 20px;
+    border-bottom: 1px solid var(--glass-border);
+    color: var(--text-main);
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+tr:hover td {
+    background: rgba(255, 255, 255, 0.02);
+}
+
+/* Action Buttons in Table */
+.action-btn {
+    padding: 6px 12px;
+    font-size: 0.8rem;
+    border-radius: var(--radius);
+    display: inline-flex;
+    margin-right: 6px;
+}
+
+.edit-btn { background: var(--primary); box-shadow: none; }
+.delete-btn { background: var(--danger); box-shadow: none; }
+.copy-btn { background: var(--accent); box-shadow: none; }
+
+.action-btn:hover {
+    transform: translateY(-1px);
+    filter: brightness(1.2);
+}
